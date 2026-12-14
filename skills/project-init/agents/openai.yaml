@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目规范助手"
+  short_description: "通过项目分析和简短问答，生成、审查并更新团队的开发协作规范"
+  default_prompt: "请使用 $project-init 分析当前项目，和我确认关键约定后生成或更新 AGENTS.md。"
